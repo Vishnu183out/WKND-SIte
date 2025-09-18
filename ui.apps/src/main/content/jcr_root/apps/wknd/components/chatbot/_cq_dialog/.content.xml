@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:description="This dialog is used to configure the properties of the Banner component."
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Banner Component Properties"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                maximized="{Boolean}true">
+                <items jcr:primaryType="nt:unstructured">
+                    <style
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Banner style"
+                        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <column
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <backgroundvarient
+                                        granite:class="cq-dialog-dropdown-showhide"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                        defaultValue="backgroundImage"
+                                        fieldDescription="Choose the background type."
+                                        fieldLabel="Background Image / Gradient"
+                                        name="./backgroundvarient">
+                                        <granite:data
+                                            jcr:primaryType="nt:unstructured"
+                                            cq-dialog-dropdown-showhide-target=".card-show-hide"/>
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <backgroundImage
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Background Image"
+                                                value="backgroundImage"/>
+                                            <gradient
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Gradient"
+                                                value="gradient"/>
+                                            <backgroundColor
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Background Color"
+                                                value="backgroundColor"/>
+                                        </items>
+                                    </backgroundvarient>
+                                    <gradient-container
+                                        granite:class="hide card-show-hide"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <granite:data
+                                            jcr:primaryType="nt:unstructured"
+                                            showhidetargetvalue="gradient"/>
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <gradientGroup
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/container"
+                                                fieldLabel="Gradient Background"
+                                                name="./gradientGroup">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <gradientDirection
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                        fieldLabel="Gradient Direction"
+                                                        name="./gradientDirection">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                            <leftToRight
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="Left to Right"
+                                                                value="to right"/>
+                                                            <topToBottom
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="Top to Bottom"
+                                                                value="to bottom"/>
+                                                            <rightToLeft
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="Right to Left"
+                                                                value="to left"/>
+                                                            <bottomToTop
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="Bottom to Top"
+                                                                value="to top"/>
+                                                        </items>
+                                                    </gradientDirection>
+                                                    <gradientType
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                        fieldLabel="Gradient Type"
+                                                        name="./gradientType"
+                                                        value="linear-gradient">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                            <linear
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="Linear Gradient"
+                                                                value="linear-gradient"/>
+                                                            <radial
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="Radial Gradient"
+                                                                value="radial-gradient"/>
+                                                        </items>
+                                                    </gradientType>
+                                                    <gradientColor1
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                        fieldLabel="Start Color"
+                                                        name="./gradientColor1"/>
+                                                    <gradientColor1Percent
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                        defaultValue="0"
+                                                        fieldLabel="Start Color Position (%)"
+                                                        max="100"
+                                                        min="0"
+                                                        name="./gradientColor1Percent"
+                                                        step="1"/>
+                                                    <gradientColor2
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                        fieldLabel="End Color"
+                                                        name="./gradientColor2"/>
+                                                    <gradientColor2Percent
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                        defaultValue="100"
+                                                        fieldLabel="End Color Position (%)"
+                                                        max="100"
+                                                        min="0"
+                                                        name="./gradientColor2Percent"
+                                                        step="1"/>
+                                                </items>
+                                            </gradientGroup>
+                                        </items>
+                                    </gradient-container>
+                                    <backgroundimage-container
+                                        granite:class="hide card-show-hide"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <granite:data
+                                            jcr:primaryType="nt:unstructured"
+                                            showhidetargetvalue="backgroundImage"/>
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <backgroundImage
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="cq/gui/components/authoring/dialog/fileupload"
+                                                allowUpload="{Boolean}false"
+                                                autoStart="{Boolean}false"
+                                                class="cq-droptarget"
+                                                fieldDescription="This is the image that will be displayed in the background."
+                                                fieldLabel="Background image"
+                                                fileNameParameter="./fileName"
+                                                fileReferenceParameter="./fileReference"
+                                                mimeTypes="[image/gif,image/jpeg,image/png,image/tiff,image/svg+xml,image/webp]"
+                                                multiple="{Boolean}false"
+                                                name="./file"
+                                                title="upload Background image/pattern"
+                                                uploadUrl="${suffix.path}"
+                                                useHTML5="{Boolean}true"/>
+                                            <backgroundColorAltText
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="This is used for accessibility purposes. Please provide a description of the background color/gradient."
+                                                fieldLabel="Background color/gradient Alt Text"
+                                                name="./altText"/>
+                                        </items>
+                                    </backgroundimage-container>
+                                    <backgroundcolor-container
+                                        granite:class="hide card-show-hide"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <granite:data
+                                            jcr:primaryType="nt:unstructured"
+                                            showhidetargetvalue="backgroundColor"/>
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <backgroundColor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldLabel="Background color"
+                                                name="./backgroundColor"/>
+                                        </items>
+                                    </backgroundcolor-container>
+                                    <foregroundImage
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="cq/gui/components/authoring/dialog/fileupload"
+                                        allowUpload="{Boolean}false"
+                                        autoStart="{Boolean}false"
+                                        class="cq-droptarget"
+                                        fieldDescription="This is the image that will be displayed in the hero banner."
+                                        fieldLabel="Foreground image"
+                                        fileNameParameter="./fileName"
+                                        fileReferenceParameter="./foregroundImage"
+                                        mimeTypes="[image/gif,image/jpeg,image/png,image/tiff,image/svg+xml,image/webp]"
+                                        multiple="{Boolean}false"
+                                        name="./file"
+                                        title="upload Foreground image/pattern"
+                                        uploadUrl="${suffix.path}"
+                                        useHTML5="{Boolean}true"/>
+                                    <foregroundImageAltText
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldDescription="This is used for accessibility purposes. Please provide a description of the foreground image/pattern."
+                                        fieldLabel="Foreground image/pattern Alt Text"
+                                        name="./foregroundImageAltText"/>
+                                </items>
+                            </column>
+                        </items>
+                    </style>
+                    <content
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="content"
+                        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+                        <items jcr:primaryType="nt:unstructured">
+                            <column
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <bannerType
+                                        granite:class="cq-dialog-dropdown-showhide"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                        defaultValue="singleCTA"
+                                        fieldDescription="Choose the type of banner you want to create."
+                                        fieldLabel="Select Banner Type"
+                                        name="./bannerType">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <withoutButton
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Without Button"
+                                                value="withoutButton"/>
+                                            <singleCTA
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Single Button"
+                                                value="singleCTA"/>
+                                            <multiCTA
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Multi Button"
+                                                value="multiCTA"/>
+                                        </items>
+                                    </bannerType>
+                                    <headline
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Headline"
+                                        name="./title"
+                                        required="{Boolean}true"/>
+                                    <description
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="cq/gui/components/authoring/dialog/richtext"
+                                        data-foundation-validation="banner.description"
+                                        fieldDescription="This is the description of the hero banner."
+                                        fieldLabel="Body copy"
+                                        name="./description"
+                                        useFixedInlineToolbar="{Boolean}true">
+                                        <rtePlugins
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceSuperType="/apps/twist-aem-migration/components/content/dialogutils/utils/rtePlugins"/>
+                                        <uiSettings
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceSuperType="/apps/twist-aem-migration/components/content/dialogutils/utils/uiSettings"/>
+                                    </description>
+                                    <primaryCTALabel
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Primary CTA Label"
+                                        name="./ctaText"/>
+                                    <primaryCTA
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                        fieldLabel="Primary CTA Link"
+                                        name="./ctaLink"
+                                        rootPath="/content"/>
+                                    <secondaryCTALabel
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Secondary CTA Label"
+                                        name="./secondaryCTALabel"/>
+                                    <secondaryCTA
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                        fieldDescription="This is the link that will be used for the secondary CTA. leave it blank if you don't want to open quote model."
+                                        fieldLabel="Secondary CTA Link (leave it blank to open quote model)"
+                                        name="./secondaryCTAPath"
+                                        rootPath="/content"/>
+                                </items>
+                            </column>
+                        </items>
+                    </content>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

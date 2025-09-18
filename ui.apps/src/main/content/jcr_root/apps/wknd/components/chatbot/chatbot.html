@@ -1,0 +1,62 @@
+<!-- Animated Human Avatar -->
+
+
+    <div class="chatbot-icon"></div>
+    <div class="chatbot-wrapper">
+      <div class="avatar-container">
+       <!-- <kiksy-pod
+          avatarid="29122024"
+          kiksytoken="1e17385e-9b68-4a0f-8bfd-c73b4fc9c59d"
+          id="kiksy-pod" >-->
+ </kiksy-pod>
+       
+<kiksy-pod avatarid="28122024" kiksytoken="5371d6c7-3b3c-4870-81b5-95c922a062e2" id="kiksy-pod"></kiksy-pod>
+       
+      </div>
+
+      <!-- Chatbot UI -->
+      <div class="chatbot-container">
+        <div class="chatbox" id="chatbox">
+          <div class="message bot">
+            Hi! Ask me anything about the WKND site.
+          </div>
+        </div>
+      </div>
+      <div class="button-area">
+        <div class="kiksyFooter__transcribe">
+          <button id="menus" class="kiksyFooter__transcribe-button">
+            <span> <img src="/content/dam/newchat.png" />Transcribe</span>
+          </button>
+        </div>
+        <div class="kiksyFooter__talk">
+          <span id="kiksy_talkbtn">
+            <img src="/content/dam/microphone.png" />
+          </span>
+
+          <span id="kiksy_repeatbtn">
+            <img src="/content/dam/voice-repeat.png" />
+          </span>
+
+          <span id="kiksy_stopbtn">
+            <img src="/content/dam/voice-stop.png" />
+          </span>
+        </div>
+        <input type="text" id="userInput" placeholder="Type your question..." />
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+ 
+<!-- Kiksy Avatar Script 
+<script src="https://kiksar-vto-dev.s3.amazonaws.com/kiksy-component/kiksy-production/Kiksy-setup/script/kiksy-component.js"></script>
+<script src="https://kiksar-vto-dev.s3.amazonaws.com/kiksy-component/kiksy-production/Kiksy-setup/script/index-Bvhu_T2q.js"></script> -->
+
+<script src="https://www.kiksy.live/js/component.js"></script>
+
+
+
+
+<!-- AEM ClientLibs -->
+<sly data-sly-use.clientLib="/libs/granite/sightly/templates/clientlib.html"
+     data-sly-call="${clientLib.js @ categories='wknd.chatbot'}"/>
+<sly data-sly-call="${clientLib.css @ categories='wknd.chatbot'}"/>
+ 
